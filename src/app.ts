@@ -8,7 +8,7 @@ app.use(express.json());
 app.use(rotaLivros)
 
 app.get('/', (req, res) => {
-    res.send('O meu irmão está aprendendo a programar junto comigo')
+    res.send('Rota funcionando')
 })
 
 export default app;
