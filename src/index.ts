@@ -1,5 +1,6 @@
 import "dotenv/config";
 import app from "./app";
+import  "./config/database";
 
 
 const porta = process.env.PORT || 3000;
